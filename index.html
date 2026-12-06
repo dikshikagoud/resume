@@ -131,6 +131,20 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips span{border:1px solid var(--burg);color:var(--maroon);border-radius:99px;padding:6px 14px;font-size:14px;transition:background .3s,color .3s}
 .chips span:hover{background:var(--burg);color:var(--ivory)}
+/* hobbies */
+.hobbies{background:var(--bg);padding:0;overflow:hidden}
+.hobbies .wrap{padding-top:170px;padding-bottom:180px}
+.hobbies .fade-in,.hobbies .fade-out{position:absolute;left:0;right:0;height:140px;pointer-events:none}
+.hobbies .fade-in{top:0;background:linear-gradient(to bottom,var(--maroon),var(--bg))}
+.hobbies .fade-out{bottom:0;background:linear-gradient(to bottom,var(--bg),var(--maroon))}
+.hobbies h2.title{max-width:900px}
+.note{max-width:860px;background:var(--card);border:1px solid var(--gold);border-left:4px solid var(--burg);padding:52px 56px;transition:transform .4s,box-shadow .4s,border-color .4s}
+.note:hover{transform:translateY(-6px);box-shadow:0 22px 40px rgba(59,36,28,.15);border-left-color:var(--gold)}
+.note p{margin:0;font-size:20px;line-height:1.85}
+.note .aside{display:block;margin-top:24px;font:italic 500 clamp(28px,3.2vw,38px)/1.2 var(--serif);color:var(--burg);letter-spacing:.01em;transition:color .4s,transform .4s}
+.note:hover .aside{transform:translateX(6px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hobbies h2.title em,:root:not([data-theme="light"]) .note .aside{color:var(--gold)}}
+:root[data-theme="dark"] .hobbies h2.title em,:root[data-theme="dark"] .note .aside{color:var(--gold)}
 /* contact + footer */
 .contact{background:var(--maroon);color:var(--ivory);text-align:center;padding-top:150px}
 .contact h2.title{color:var(--ivory)}.contact h2.title em{color:var(--gold)}
@@ -147,6 +161,7 @@ footer p{margin:10px 0 0;font-size:13px;letter-spacing:.2em;text-transform:upper
 @media (max-width:1024px) and (min-width:901px){
 .job{padding:44px 38px;grid-template-columns:100px 1fr}.job .big{font-size:88px}
 .stat{padding:0 20px}
+.links{gap:24px}
 }
 @media (max-width:900px){
 .links{position:fixed;inset:0 0 auto 0;top:calc(62px + env(safe-area-inset-top,0px));background:var(--maroon);flex-direction:column;gap:0;padding:10px 28px 24px;transform:translateY(-130%);transition:transform .4s;z-index:-1}
@@ -158,6 +173,10 @@ footer p{margin:10px 0 0;font-size:13px;letter-spacing:.2em;text-transform:upper
 .job{grid-template-columns:1fr;padding:36px 26px}.job .big{font-size:72px}.job ul{columns:1}
 .stat{padding:0 16px}
 section{padding:80px 0}.hero{padding-top:130px}
+.hobbies{padding:0}
+.hobbies .wrap{padding-top:140px;padding-bottom:150px}
+.note{padding:36px 26px}
+.note p{font-size:18px}
 }
 @media (max-width:560px){
 .stats{grid-template-columns:1fr;padding-top:8px}
@@ -179,7 +198,7 @@ html{scroll-behavior:auto}
 <nav id="nav" aria-label="Primary"><div class="wrap">
 <a class="logo" href="#home">DIKSHIKA.</a>
 <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
-<ul class="links" id="menu"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#work">Work</a></li><li><a href="#beyond">Beyond</a></li><li><a href="#contact">Contact</a></li></ul>
+<ul class="links" id="menu"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#work">Work</a></li><li><a href="#beyond">Beyond</a></li><li><a href="#hobbies">Hobbies</a></li><li><a href="#contact">Contact</a></li></ul>
 </div></nav>
 <main>
 <section class="hero" id="home"><div class="wrap">
@@ -256,6 +275,14 @@ html{scroll-behavior:auto}
 <div class="box"><h4>Analytics &amp; Business Tools</h4><div class="chips"><span>Microsoft Excel</span><span>Google Sheets</span><span>Tableau</span><span>Zoho CRM</span></div></div>
 <div class="box"><h4>Collaboration &amp; Productivity</h4><div class="chips"><span>Google Docs</span><span>Google Drive</span><span>Notion</span></div></div>
 </div></div></div><div class="fade-b" style="background:linear-gradient(to bottom,var(--esp),var(--maroon));height:140px;bottom:0"></div><div style="height:90px"></div></section>
+
+<section class="hobbies" id="hobbies"><div class="fade-in"></div><div class="wrap">
+<span class="label rv">Beyond the Resume</span>
+<h2 class="title rv">Things I do that don’t require a <em>PowerPoint.</em></h2>
+<div class="note rv">
+<p>I sing like I have a record deal, dance like there’s no CCTV, and play football with a level of competitiveness that occasionally makes me forget it’s a hobby. I enjoy discovering new artists, exploring unfamiliar places, and documenting life through photography — often at the expense of my phone’s storage. I also have a keen interest in psychology and human behaviour, so there’s a slight chance I’m analysing you while you’re talking. <em class="aside">(I probably am.)</em></p>
+</div>
+</div><div class="fade-out"></div></section>
 
 <section class="contact" id="contact" style="padding-top:60px"><div class="wrap">
 <span class="label rv" style="color:var(--gold)">Contact</span>
