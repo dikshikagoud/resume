@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -105,6 +106,14 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between}
 .job li::before{content:"";position:absolute;left:0;top:17px;width:10px;height:1px}
 .odd{background:var(--maroon);color:var(--ivory)}.odd .big,.odd .role,.odd .cat,.odd .badge{color:var(--gold)}.odd li::before{background:var(--gold)}.odd h3{color:var(--ivory)}
 .even{background:var(--gold);color:var(--ink)}.even h3,.even .role{color:var(--maroon)}.even .big,.even .cat,.even .badge{color:var(--burg)}.even li::before{background:var(--burg)}
+/* LONSAE highlights */
+.job .d + .d{margin-top:-4px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin:30px 0 8px;padding:26px 0 8px;border-top:1px solid rgba(196,164,132,.45);max-width:760px}
+.stat{padding:0 28px;border-left:1px solid rgba(196,164,132,.45)}
+.stat:first-child{padding-left:0;border-left:0}
+.stat strong{display:block;font:italic 500 clamp(44px,5.4vw,72px)/1 var(--serif);color:var(--gold);letter-spacing:-.01em}
+.stat span{display:block;margin-top:10px;font:600 11px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--ivory);opacity:.92}
+.stat-note{margin:14px 0 22px;font:italic 400 15px/1.5 var(--serif);color:var(--gold);opacity:.9;letter-spacing:.02em}
 /* beyond */
 .dark{background:var(--esp);color:var(--ivory)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-bottom:90px}
@@ -135,6 +144,10 @@ footer p{margin:10px 0 0;font-size:13px;letter-spacing:.2em;text-transform:upper
 /* reveal */
 .rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s ease}
 .rv.in{opacity:1;transform:none}
+@media (max-width:1024px) and (min-width:901px){
+.job{padding:44px 38px;grid-template-columns:100px 1fr}.job .big{font-size:88px}
+.stat{padding:0 20px}
+}
 @media (max-width:900px){
 .links{position:fixed;inset:0 0 auto 0;top:calc(62px + env(safe-area-inset-top,0px));background:var(--maroon);flex-direction:column;gap:0;padding:10px 28px 24px;transform:translateY(-130%);transition:transform .4s;z-index:-1}
 .links.open{transform:none}.links a{display:block;padding:16px 0;border-bottom:1px solid rgba(196,164,132,.25)}
@@ -143,7 +156,16 @@ footer p{margin:10px 0 0;font-size:13px;letter-spacing:.2em;text-transform:upper
 .frame{margin:20px auto 0;max-width:320px;order:-1}.frame::before{transform:translate(14px,14px)}
 .cards3,.cols{grid-template-columns:1fr}
 .job{grid-template-columns:1fr;padding:36px 26px}.job .big{font-size:72px}.job ul{columns:1}
+.stat{padding:0 16px}
 section{padding:80px 0}.hero{padding-top:130px}
+}
+@media (max-width:560px){
+.stats{grid-template-columns:1fr;padding-top:8px}
+.stat{padding:20px 0;border-left:0;border-bottom:1px solid rgba(196,164,132,.45);display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+.stat:last-child{border-bottom:0}
+.stat strong{font-size:52px;min-width:150px}
+.stat span{margin-top:0;flex:1;min-width:120px}
+.badge{margin-left:0;margin-top:8px}
 }
 @media (prefers-reduced-motion:reduce){
 html{scroll-behavior:auto}
@@ -176,7 +198,7 @@ html{scroll-behavior:auto}
 <span class="label rv">About</span>
 <h2 class="title rv">Professional <em>profile.</em></h2>
 <div class="about">
-<p class="rv">I’m Dikshika Goud Pabathi — a management student at NALSAR University of Law and a Digital Business student at IIM Bangalore, currently exploring the startup ecosystem as a Business Growth &amp; Strategy Intern at Payism Pvt. Ltd. My interests lie at the intersection of marketing, business growth, creative storytelling, and entrepreneurship. I focus on developing practical strategies and seeing them through to execution.</p>
+<p class="rv">I’m Dikshika Goud Pabathi — a management student at NALSAR University of Law and a Digital Business student at IIM Bangalore, exploring the intersection of marketing, business strategy, and entrepreneurship through my experience as a Business Growth and Strategy Intern at LONSAE and Marketing Strategist at Payism Pvt. Ltd. From developing scalable community frameworks to designing unconventional marketing campaigns, I focus on transforming ideas into actionable strategies with meaningful impact.</p>
 <ol class="tl rv" aria-label="Education timeline" style="list-style:none">
 <li><small>2026–2029 · Currently pursuing</small><b>IIM Bangalore</b><span>Digital Business &amp; Entrepreneurship (DBE)</span></li>
 <li><small>2025–2030 · Currently pursuing</small><b>NALSAR University of Law, Hyderabad</b><span>Integrated Programme in Management (BBA+MBA)</span></li>
@@ -188,8 +210,8 @@ html{scroll-behavior:auto}
 <span class="label rv">Expertise</span>
 <h2 class="title rv">Areas of <em>expertise.</em></h2>
 <div class="cards3">
-<article class="card rv"><span class="num">01</span><h3>Creative &amp; Marketing</h3><ul><li>Content Strategy</li><li>Brand Storytelling</li><li>Social Media Marketing</li><li>Campaign Ideation</li><li>Copywriting</li><li>Creative Direction</li></ul></article>
-<article class="card rv"><span class="num">02</span><h3>Business &amp; Strategy</h3><ul><li>Business Development</li><li>Market Research</li><li>STP &amp; SWOT Analysis</li><li>Growth Strategy</li><li>CRM Operations</li><li>Leadership &amp; Communication</li></ul></article>
+<article class="card rv"><span class="num">01</span><h3>Creative &amp; Marketing</h3><ul><li>Content Strategy</li><li>Brand Storytelling</li><li>Social Media Marketing</li><li>Campaign Ideation</li><li>Guerrilla Marketing</li><li>Experiential Marketing</li><li>Copywriting</li><li>Creative Direction</li></ul></article>
+<article class="card rv"><span class="num">02</span><h3>Business &amp; Strategy</h3><ul><li>Business Development</li><li>Market Research</li><li>Competitive Benchmarking</li><li>Pricing Strategy</li><li>Consumer Segmentation</li><li>STP &amp; SWOT Analysis</li><li>Growth Strategy</li><li>Community Building</li><li>Strategic Partnerships</li><li>CRM Operations</li><li>Leadership &amp; Communication</li></ul></article>
 <article class="card rv"><span class="num">03</span><h3>Tools &amp; Analytics</h3><ul><li>Microsoft Excel</li><li>Google Sheets</li><li>Canva</li><li>PowerPoint</li><li>Tableau</li><li>Zoho CRM</li><li>Social Media Analytics</li></ul></article>
 </div></div></section>
 
@@ -197,11 +219,21 @@ html{scroll-behavior:auto}
 <span class="label rv">Work</span>
 <h2 class="title rv">Professional <em>experience.</em></h2>
 <div class="work">
-<article class="job odd rv"><div class="big">01</div><div><h3>PAYISM PVT. LTD.</h3><p class="role">Business Growth &amp; Strategy Intern <span class="badge">Currently working</span></p><p class="cat">Startup / Business Growth / Strategy</p><p class="d">Working in a dynamic startup environment, contributing to business growth initiatives, market research, retailer engagement, and strategic development.</p><ul><li>Retailer engagement and retention</li><li>Business growth strategy</li><li>Market research</li><li>Business model exploration</li><li>Startup operations</li></ul></div></article>
-<article class="job even rv"><div class="big">02</div><div><h3>DIGITAL EDIFY</h3><p class="role">Business Development Intern</p><p class="cat">Business Development / Strategy</p><p class="d">Worked on lead outreach, CRM operations, market research, and strategic business development.</p><ul><li>Managed Zoho CRM operations</li><li>Conducted STP and SWOT analysis</li><li>Contributed to a six-phase growth strategy</li><li>Authored Sales, Support, and Marketing Strategy documents</li></ul></div></article>
-<article class="job odd rv"><div class="big">03</div><div><h3>TRINITY NEXUS</h3><p class="role">Content Writing Head</p><p class="cat">Content / Leadership / Marketing</p><p class="d">Led content operations for a student-focused startup, combining creative storytelling with team leadership.</p><ul><li>Led a team of 15–20 content-writing interns</li><li>Developed articles and Instagram content</li><li>Maintained brand consistency</li><li>Supported organic Instagram visibility</li></ul></div></article>
-<article class="job even rv"><div class="big">04</div><div><h3>NALSTREET</h3><p class="role">Head of Marketing &amp; Communications</p><p class="cat">Marketing / Leadership / Content Creation</p><p class="d">Leading marketing and communications through creative content, audience engagement, and strategic event promotion.</p><ul><li>Promoted from Marketing Associate to Head</li><li>Developed social media content strategies</li><li>Created finance-focused reels</li><li>Led event marketing initiatives</li></ul></div></article>
-<article class="job odd rv"><div class="big">05</div><div><h3>YOUTH FOR SEVA</h3><p class="role">Social Internship</p><p class="cat">Social Impact / Community Engagement</p><p class="d">Contributed to education, awareness, and community development through meaningful grassroots initiatives.</p><ul><li>Conducted menstrual health awareness sessions</li><li>Facilitated life-skills education</li><li>Supported student education assistance initiatives</li></ul></div></article>
+<article class="job odd rv"><div class="big">01</div><div><h3>LONSAE</h3><p class="role">Business Growth and Strategy Intern</p><p class="cat">Business Strategy / Community Building / Experiential Marketing</p>
+<p class="d">Addressing gaps in menopause awareness by developing a scalable pan-India community framework built on SOPs, ambassador programmes and strategic partnerships.</p>
+<p class="d">Strengthening Menorhiza’s competitive positioning through market research, competitor benchmarking and pricing analysis, with data-driven recommendations on pricing and product differentiation. Designing cost-efficient guerrilla and experiential campaigns to build brand awareness and drive app adoption.</p>
+<div class="stats" role="list" aria-label="Targets for the LONSAE initiatives">
+<div class="stat" role="listitem"><strong>2.5M+</strong><span>Targeted Community Reach</span></div>
+<div class="stat" role="listitem"><strong>200+</strong><span>Targeted Launch Attendees</span></div>
+<div class="stat" role="listitem"><strong>600+</strong><span>Targeted Survey Responses</span></div>
+</div>
+<p class="stat-note">Figures represent project targets, not achieved results.</p>
+<ul><li>Pan-India community framework</li><li>Ambassador programmes and SOPs</li><li>Competitor benchmarking and pricing analysis</li><li>Guerrilla and experiential campaigns</li></ul></div></article>
+<article class="job even rv"><div class="big">02</div><div><h3>PAYISM PVT. LTD.</h3><p class="role">Marketing Strategist <span class="badge">Currently working</span></p><p class="cat">Marketing / Growth Strategy / Retailer Engagement</p><p class="d">Working in a dynamic startup environment, contributing to marketing and growth initiatives, market research, retailer engagement, and strategic development.</p><ul><li>Retailer engagement and retention</li><li>Marketing and growth strategy</li><li>Market research</li><li>Business model exploration</li><li>Startup operations</li></ul></div></article>
+<article class="job odd rv"><div class="big">03</div><div><h3>DIGITAL EDIFY</h3><p class="role">Business Development Intern</p><p class="cat">Business Development / Strategy</p><p class="d">Worked on lead outreach, CRM operations, market research, and strategic business development.</p><ul><li>Managed Zoho CRM operations</li><li>Conducted STP and SWOT analysis</li><li>Contributed to a six-phase growth strategy</li><li>Authored Sales, Support, and Marketing Strategy documents</li></ul></div></article>
+<article class="job even rv"><div class="big">04</div><div><h3>TRINITY NEXUS</h3><p class="role">Content Writing Head</p><p class="cat">Content / Leadership / Marketing</p><p class="d">Led content operations for a student-focused startup, combining creative storytelling with team leadership.</p><ul><li>Led a team of 15–20 content-writing interns</li><li>Developed articles and Instagram content</li><li>Maintained brand consistency</li><li>Supported organic Instagram visibility</li></ul></div></article>
+<article class="job odd rv"><div class="big">05</div><div><h3>NALSTREET</h3><p class="role">Head of Marketing &amp; Communications</p><p class="cat">Marketing / Leadership / Content Creation</p><p class="d">Leading marketing and communications through creative content, audience engagement, and strategic event promotion.</p><ul><li>Promoted from Marketing Associate to Head</li><li>Developed social media content strategies</li><li>Created finance-focused reels</li><li>Led event marketing initiatives</li></ul></div></article>
+<article class="job even rv"><div class="big">06</div><div><h3>YOUTH FOR SEVA</h3><p class="role">Social Internship</p><p class="cat">Social Impact / Community Engagement</p><p class="d">Contributed to education, awareness, and community development through meaningful grassroots initiatives.</p><ul><li>Conducted menstrual health awareness sessions</li><li>Facilitated life-skills education</li><li>Supported student education assistance initiatives</li></ul></div></article>
 </div></div></section>
 
 <section class="dark" id="beyond"><div class="fade-t"></div><div class="wrap" style="padding-top:60px">
@@ -215,9 +247,9 @@ html{scroll-behavior:auto}
 <h2 class="title rv">Skills <em>overview</em></h2>
 <div class="skills">
 <div class="cols rv">
-<div><span class="tab">Creative thinking</span><ul><li>Content Writing</li><li>Creative Ideation</li><li>Storytelling</li><li>Creating Marketing Campaigns</li><li>Campaign Execution</li><li>Content Strategy</li><li>Brand Communication</li></ul></div>
-<div><span class="tab">Analytical Skills</span><ul><li>Microsoft Excel</li><li>Google Sheets</li><li>Canva</li><li>Tableau</li><li>Microsoft PowerPoint</li><li>Zoho CRM</li><li>Market Research</li><li>Data Analysis</li><li>Social Media Analytics</li></ul></div>
-<div><span class="tab">Leadership</span><ul><li>Team Leadership &amp; Mentoring</li><li>Public Speaking</li><li>Strategic Communication</li><li>Event Planning &amp; Coordination</li><li>Problem-Solving</li><li>Critical Thinking</li><li>Teamwork &amp; Collaboration</li></ul></div>
+<div><span class="tab">Creative thinking</span><ul><li>Content Writing</li><li>Creative Ideation</li><li>Storytelling</li><li>Creating Marketing Campaigns</li><li>Campaign Execution</li><li>Guerrilla &amp; Experiential Marketing</li><li>Content Strategy</li><li>Brand Communication</li></ul></div>
+<div><span class="tab">Analytical Skills</span><ul><li>Microsoft Excel</li><li>Google Sheets</li><li>Canva</li><li>Tableau</li><li>Microsoft PowerPoint</li><li>Zoho CRM</li><li>Market Research</li><li>Competitive Benchmarking</li><li>Pricing Strategy</li><li>Consumer Segmentation</li><li>Data Analysis</li><li>Social Media Analytics</li></ul></div>
+<div><span class="tab">Leadership</span><ul><li>Team Leadership &amp; Mentoring</li><li>Community Building</li><li>Strategic Partnerships</li><li>Public Speaking</li><li>Strategic Communication</li><li>Event Planning &amp; Coordination</li><li>Problem-Solving</li><li>Critical Thinking</li><li>Teamwork &amp; Collaboration</li></ul></div>
 </div>
 <div class="glance rv"><h3>Skills at a Glance</h3>
 <div class="box"><h4>Creative &amp; Design Tools</h4><div class="chips"><span>Canva</span><span>PowerPoint</span></div></div>
@@ -248,3 +280,4 @@ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es
 </script>
 </body>
 </html>
+```
